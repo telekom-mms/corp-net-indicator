@@ -1,13 +1,11 @@
 module github.com/telekom-mms/corp-net-indicator
 
-go 1.23.0
-
-toolchain go1.23.5
+go 1.25.0
 
 require (
 	github.com/diamondburned/gotk4/pkg v0.2.2
 	github.com/slytomcat/systray v1.10.2
-	golang.org/x/text v0.21.0
+	golang.org/x/text v0.39.0
 )
 
 require (
@@ -28,7 +26,7 @@ require (
 	github.com/telekom-mms/fw-id-agent v1.1.2
 	github.com/telekom-mms/oc-daemon v1.2.0
 	go4.org/unsafe/assume-no-moving-gc v0.0.0-20231121144256-b99613f794b6 // indirect
-	golang.org/x/sync v0.10.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.28.0 // indirect
 )
 
